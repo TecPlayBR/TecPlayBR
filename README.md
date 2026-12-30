@@ -1,128 +1,71 @@
-<!--
-Profile README — TecPlayBR
-Paleta: ciano #00E4FF / roxo #7B2FFF sobre dark #0D1117
--->
-
-<!-- ===== HERO / BANNER ===== -->
-<a href="#">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00E4FF,100:7B2FFF&height=200&section=header&text=Bryan%20Paim%20Garcia&fontSize=40&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Desenvolvedor%20de%20Sistemas%20%E2%80%A2%20Game%20Developer%20%E2%80%A2%20Fundador%20da%20Tecplay&descSize=16&descAlignY=58" alt="header"/>
-</a>
-
-<!-- ===== TYPING EFFECT ===== -->
 <div align="center">
-  <a href="https://github.com/TecPlayBR">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=2800&pause=900&color=00E4FF&center=true&vCenter=true&width=600&lines=Desenvolvedor+de+jogos+e+sistemas;Servidores+%E2%80%A2+Mods+%E2%80%A2+Infraestrutura;Backend+%E2%80%A2+Frontend+%E2%80%A2+Automa%C3%A7%C3%A3o;Transformando+ideias+em+c%C3%B3digo." alt="Typing SVG"/>
-  </a>
-</div>
 
----
-
-## 🚀 Sobre mim
-
-> 🎮 Desenvolvedor de jogos e sistemas, apaixonado por tecnologia desde os 15 anos. Atuo na criação de **servidores, mods e sistemas personalizados**, integrando **backend, frontend e infraestrutura** com eficiência e criatividade.
-
-- <img src="https://flagcdn.com/w20/br.png" height="13" alt="Brasil"/> Brasileiro, 23 anos — **Caxias do Sul / RS**
-- 💼 Fundador da **Tecplay** — desenvolvimento e hospedagem de servidores (DayZ e além)
-- 💡 Programando desde os **15 anos**, formado **Técnico em Informática**
-- 📜 Certificações Microsoft: **MS-900** e **MIE** (Microsoft Innovative Educator)
-- 🧩 Atuo em três frentes ao mesmo tempo: **Dev • Infra • Negócio**
-- ⚽ Preparador de goleiros nas horas vagas (equilíbrio é tudo 😄)
-
-<div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=2500&pause=800&color=7B2FFF&center=true&vCenter=true&width=520&lines=Compilando+mods...+%F0%9F%94%A7;Servidores+online+%E2%9C%85;Debugando+%C3%A0s+3+da+manh%C3%A3+%F0%9F%8C%99;Dev+de+dia%2C+goleiro+nas+horas+vagas+%F0%9F%A7%A4;Caf%C3%A9+%3E+Bugs+%E2%98%95" alt="status divertido"/>
-</div>
-
----
-
-## 🧠 Stack
-
-**Linguagens**
-<p>
-  <img src="https://skillicons.dev/icons?i=js,ts,html,css,php,python,c,cs,cpp,java,bash,powershell" />
-</p>
-
-**Frontend & Backend**
-<p>
-  <img src="https://skillicons.dev/icons?i=react,nextjs,vue,nodejs,laravel,bootstrap,postgres,mysql,firebase" />
-</p>
-
-**Game Dev**
-<p>
-  <img src="https://skillicons.dev/icons?i=unity,unreal,blender" />
-</p>
-<p>
-  <img src="assets/enfusion.png" height="40" alt="Enfusion"/>
-  <img src="https://img.shields.io/badge/DayZ_Tools-Modding-7B2FFF?style=for-the-badge&labelColor=0D1117" alt="DayZ Tools"/>
-  <img src="https://img.shields.io/badge/Arma_Tools-Assets-00E4FF?style=for-the-badge&labelColor=0D1117" alt="Arma Tools"/>
-  <img src="https://img.shields.io/badge/Forge-Workshop-7B2FFF?style=for-the-badge&labelColor=0D1117" alt="Forge"/>
-</p>
-
-**Infra, Cloud & Ferramentas**
-<p>
-  <img src="https://skillicons.dev/icons?i=windows,kali,azure,git,vscode,figma" />
-</p>
-<p>
-  <img src="https://img.shields.io/badge/DZSA_Launcher-Servers-00E4FF?style=for-the-badge&labelColor=0D1117" alt="DZSA Launcher"/>
-</p>
-
-**Microsoft / Low-code & Outros**
-<!-- Logos locais: ícones do Power Platform/SharePoint/Oracle foram removidos do simple-icons, então o shields.io não os renderiza. -->
-<p>
-  <img src="assets/power-automate.png" height="40" alt="Power Automate"/>
-  <img src="assets/power-apps.png" height="40" alt="Power Apps"/>
-  <img src="assets/sharepoint.png" height="40" alt="SharePoint"/>
-  <img src="assets/plsql.png" height="40" alt="PL/SQL (Oracle)"/>
-  <img src="assets/rest.png" height="40" alt="REST APIs"/>
-</p>
-<p>
-  <img src="https://img.shields.io/badge/Apps_Script-00E4FF?style=for-the-badge&logo=googleappsscript&logoColor=white&labelColor=0D1117" alt="Apps Script"/>
-  <img src="https://img.shields.io/badge/Trello-0052CC?style=for-the-badge&logo=trello&logoColor=white&labelColor=0D1117" alt="Trello"/>
-</p>
-
----
-
-## 🕹️ Área Gamer & Mods
-
-- 🎯 **Mods personalizados** — armas, sistemas, interfaces e eventos para DayZ
-- 🧩 **Sistemas de economia, loot, eventos e keycards**
-- 🌍 Administração de servidores com **auto-restart, proteção DDoS e integração DZSA Launcher**
-- 🔐 **Enforce Script**, configuração XML e estrutura completa de mods
-
----
-
-## 📈 Estatísticas
-
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=TecPlayBR&show_icons=true&hide_border=true&bg_color=0D1117&title_color=00E4FF&icon_color=00E4FF&text_color=C9D1D9&ring_color=00E4FF" alt="GitHub Stats"/>
-  <img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=TecPlayBR&hide_border=true&background=0D1117&stroke=00E4FF&ring=00E4FF&fire=7B2FFF&currStreakNum=FFFFFF&currStreakLabel=00E4FF&sideNums=FFFFFF&sideLabels=00E4FF&dates=C9D1D9" alt="Streak"/>
-</div>
-
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=TecPlayBR&layout=compact&hide_border=true&bg_color=0D1117&title_color=00E4FF&text_color=C9D1D9" alt="Top Langs"/>
-</div>
-
-<!-- Troféus: self-hospedado no Vercel (github-profile-trophy do gabriel-logan), para não depender do serviço público que vivia caindo. -->
-<div align="center">
-  <img src="https://bryan-sooty.vercel.app/?username=TecPlayBR&theme=algolia&no-frame=true&no-bg=true&margin-w=4&column=7" alt="Trophies"/>
-</div>
-
-<!-- ===== SNAKE (precisa da Action — ver instruções) ===== -->
-<div align="center">
-  <img src="https://raw.githubusercontent.com/TecPlayBR/TecPlayBR/output/github-contribution-grid-snake-dark.svg" alt="Snake animation"/>
-</div>
-
----
-
-## 🌐 Conecte-se comigo
-
-<div align="center">
-  <a href="https://discord.gg/tecz" target="_blank"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white"/></a>
-  <a href="https://www.youtube.com/@tecplay_br" target="_blank"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white"/></a>
-  <a href="https://github.com/TecPlayBR" target="_blank"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
-</div>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:123C4A,100:00B8D9&height=190&section=header&text=Bryan%20Paim%20Garcia&fontSize=40&fontColor=F5F7FA&animation=fadeIn&fontAlignY=38&desc=Dev%20de%20sistemas%20%7C%20Game%20dev%20%7C%20Fundador%20da%20Tecplay&descSize=16&descAlignY=60" alt="Banner de Bryan Paim Garcia" />
 
 <br/>
 
+<strong>Transformo ideias em sistemas, jogos e experiências para comunidades.</strong>
+
+<br/><br/>
+
+<a href="https://github.com/TecPlayBR"><img src="https://img.shields.io/badge/GitHub-TecPlayBR-161B22?style=for-the-badge&logo=github" alt="GitHub TecPlayBR"/></a>
+<a href="https://www.youtube.com/@tecplay_br"><img src="https://img.shields.io/badge/YouTube-Tecplay-FF0033?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube Tecplay"/></a>
+<a href="https://discord.gg/tecz"><img src="https://img.shields.io/badge/Discord-TecZ-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord TecZ"/></a>
+
+</div>
+
+## Sobre mim
+
+Sou desenvolvedor de sistemas e jogos e fundador da **Tecplay**, em Caxias do Sul, RS. Trabalho com software, servidores, mods e infraestrutura, acompanhando os projetos da ideia até a operação.
+
+- Técnico em Informática, programando desde os 15 anos
+- Certificações Microsoft: MS-900 e Microsoft Innovative Educator
+- Também atuo como preparador de goleiros
+
+## O que eu construo
+
+| Área | Projetos e foco |
+|---|---|
+| **Jogos e comunidades** | Servidores, mods, eventos e sistemas para DayZ |
+| **Software** | Aplicações web, automações, APIs e ferramentas internas |
+| **Infraestrutura** | Hospedagem, redes, monitoramento e administração de servidores |
+
+## Tecnologias
+
+**Linguagens**  
+<img src="https://skillicons.dev/icons?i=js,ts,html,css,php,python,c,cs,cpp,java,bash,powershell" alt="JavaScript, TypeScript, HTML, CSS, PHP, Python, C, C#, C++, Java, Bash e PowerShell"/>
+
+**Web, dados e ferramentas**  
+<img src="https://skillicons.dev/icons?i=react,nextjs,vue,nodejs,laravel,bootstrap,postgres,mysql,firebase,git,vscode,figma" alt="React, Next.js, Vue, Node.js, Laravel, Bootstrap, PostgreSQL, MySQL, Firebase, Git, VS Code e Figma"/>
+
+**Jogos e infraestrutura**  
+<img src="https://skillicons.dev/icons?i=unity,unreal,blender,windows,azure,kali" alt="Unity, Unreal Engine, Blender, Windows, Azure e Kali Linux"/>
+
+<p>
+  <img src="assets/enfusion.png" height="34" alt="Enfusion"/>
+  <img src="assets/power-automate.png" height="34" alt="Power Automate"/>
+  <img src="assets/power-apps.png" height="34" alt="Power Apps"/>
+  <img src="assets/sharepoint.png" height="34" alt="SharePoint"/>
+  <img src="assets/plsql.png" height="34" alt="PL/SQL"/>
+  <img src="assets/rest.png" height="34" alt="REST APIs"/>
+</p>
+
+## Projetos em destaque
+
+- [**DayZ**](https://github.com/TecPlayBR/DayZ) · Mods e recursos para servidores
+- [**DayZ Website**](https://github.com/TecPlayBR/DayZWebsite) · Plataforma da comunidade
+- [**Selo Shinobi**](https://github.com/TecPlayBR/Selo-Shinobi) · Jogo web em desenvolvimento
+- [**SafeHome**](https://github.com/TecPlayBR/SafeHome) · Plataforma de gestão residencial
+- [**HubArena**](https://github.com/TecPlayBR/HubArena) · Arena de discussão para projetos
+
+## Troféus
+
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7B2FFF,100:00E4FF&height=120&section=footer&text=Transformando%20ideias%20em%20c%C3%B3digo&fontSize=18&fontColor=ffffff&fontAlignY=70" alt="footer"/>
+  <img src="https://bryan-sooty.vercel.app/?username=TecPlayBR&theme=algolia&no-frame=true&no-bg=true&margin-w=4&column=6" alt="Troféus do GitHub de TecPlayBR"/>
+</div>
+
+---
+
+<div align="center">
+  <sub>Feito em Caxias do Sul, RS · Construindo a próxima ideia, uma etapa por vez.</sub>
 </div>
