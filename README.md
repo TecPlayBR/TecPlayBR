@@ -86,7 +86,7 @@ Paleta: ciano #00E4FF / roxo #7B2FFF sobre dark #0D1117
 - 🎯 **Mods personalizados** — armas, sistemas, interfaces e eventos para DayZ
 - 🧩 **Sistemas de economia, loot, eventos e keycards**
 - 🌍 Administração de servidores com **auto-restart, proteção DDoS e integração DZSA Launcher**
-- 🔐 **Enfusion Script (C++)**, configuração XML e estrutura completa de mods
+- 🔐 **Enforce Script**, configuração XML e estrutura completa de mods
 
 ---
 
